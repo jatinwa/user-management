@@ -1,0 +1,37 @@
+@UserManagementApi_HostAddress = https://localhost:7221
+
+GET {{UserManagementApi_HostAddress}}/api/users
+Accept: application/json
+
+###
+
+GET {{UserManagementApi_HostAddress}}/api/users/1
+Accept: application/json
+
+###
+
+POST {{UserManagementApi_HostAddress}}/api/users
+Content-Type: application/json
+
+{
+  "firstName": "Ava",
+  "lastName": "Sharma",
+  "email": "ava.sharma@example.com",
+  "age": 27
+}
+
+###
+
+PUT {{UserManagementApi_HostAddress}}/api/users/1
+Content-Type: application/json
+
+{
+  "firstName": "Ava",
+  "lastName": "Patel",
+  "email": "ava.patel@example.com",
+  "age": 28
+}
+
+###
+
+DELETE {{UserManagementApi_HostAddress}}/api/users/1
